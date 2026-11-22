@@ -1,8 +1,5 @@
 {
   "offen": [
-    "Bond fund vs Individual bond",
-    "Expense ratio vs Load fee",
-    "Duration vs Convexity",
     "Disposable income vs Discretionary income",
     "Time value vs Intrinsic value",
     "Personal loan vs Line of credit"
@@ -258,6 +255,9 @@
     "callable-bond-vs-non-callable-bond",
     "sales-tax-vs-vat",
     "beta-vs-correlation",
-    "authorized-user-vs-primary-cardholder"
+    "authorized-user-vs-primary-cardholder",
+    "bond-fund-vs-individual-bond",
+    "expense-ratio-vs-load-fee",
+    "duration-vs-convexity"
   ]
 }

@@ -1,0 +1,10 @@
+A bond's price does not fall in a straight line when rates rise. It bends.
+Duration describes the straight part. Convexity describes the bend.
+Duration estimates how much a bond's price changes when rates move by one percentage point.
+With a duration of seven, a one point rise means a price drop of roughly seven percent.
+But that estimate is a straight line, and the real price curve is not straight.
+Convexity measures how much that curve bends, so how duration itself changes as rates move.
+For a normal bond, the real loss is a bit smaller and the real gain a bit bigger than duration says.
+The difference: duration is the first estimate of rate risk, convexity is the correction for the curve.
+For small rate moves duration is enough, for big moves convexity starts to matter.
+Duration draws the line. Convexity tells you how far reality bends away from it.

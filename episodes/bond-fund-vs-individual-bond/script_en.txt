@@ -1,0 +1,10 @@
+Hold a bond to the end and you get your money back. A bond fund has no end.
+That one detail changes how the two behave when rates move.
+An individual bond has a maturity date and a face value it repays on that day.
+If the issuer does not default, price swings before then do not change that final payment.
+A bond fund pools money to own many bonds at once.
+It keeps selling old bonds and buying new ones, so the fund itself never matures.
+Its price moves every day with interest rates, and there is no date it returns to a set value.
+The difference: an individual bond has a fixed end and payout, a bond fund has neither.
+In exchange the fund spreads the risk over hundreds of issuers, which one bond cannot do.
+A bond is a loan with a finish line. A bond fund is a stream of loans that never stops.

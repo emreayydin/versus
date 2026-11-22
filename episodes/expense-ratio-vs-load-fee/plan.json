@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "slug": "expense-ratio-vs-load-fee",
+  "thema": "Expense ratio vs Load fee",
+  "begriffe": [
+    "Expense ratio",
+    "Load fee"
+  ],
+  "ueberschrift": "Expense ratio vs Load fee",
+  "titel": "Expense ratio vs Load fee - What's the Difference?",
+  "beschreibung": "Expense ratio versus load fee: a yearly fund cost versus a one-time sales charge, with a ten thousand dollar example.\n\n#shorts #funds #fees #investing101 #personalfinance\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "Expense ratio",
+    "Load fee",
+    "Personal finance",
+    "Money basics",
+    "Comparison"
+  ],
+  "hashtags": [
+    "#funds",
+    "#fees",
+    "#investing101",
+    "#personalfinance"
+  ],
+  "thumbnail": {
+    "zeile": "yearly vs one time",
+    "zahl": null,
+    "icon": "prozent"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "EXPENSE RATIO",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "schere",
+      "diagramm": null,
+      "wort": "LOAD",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": "runter",
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          50,
+          500
+        ],
+        "achse": [
+          "expense ratio",
+          "front load"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "balken",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}
