@@ -1,0 +1,10 @@
+An option can be worth money even if using it today would earn nothing.
+Its price is built from two parts.
+Intrinsic value is what the option would be worth if you exercised it right now.
+A call with a strike of one hundred on a stock at one hundred eight has eight dollars of intrinsic value.
+If that call costs eleven dollars, the other three dollars are time value.
+Time value is what buyers pay for the chance that the price moves further before expiration.
+It shrinks as expiration gets closer and reaches zero on the last day.
+The difference: intrinsic value is what the option is worth now, time value is the price of what might happen.
+An option that is out of the money has no intrinsic value at all, only time value.
+Intrinsic value is the part you can cash today. Time value is the part that melts.

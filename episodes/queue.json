@@ -1,9 +1,5 @@
 {
-  "offen": [
-    "Disposable income vs Discretionary income",
-    "Time value vs Intrinsic value",
-    "Personal loan vs Line of credit"
-  ],
+  "offen": [],
   "used": [
     "stocks-vs-bonds",
     "saving-vs-investing",
@@ -258,6 +254,9 @@
     "authorized-user-vs-primary-cardholder",
     "bond-fund-vs-individual-bond",
     "expense-ratio-vs-load-fee",
-    "duration-vs-convexity"
+    "duration-vs-convexity",
+    "disposable-income-vs-discretionary-income",
+    "time-value-vs-intrinsic-value",
+    "personal-loan-vs-line-of-credit"
   ]
 }
