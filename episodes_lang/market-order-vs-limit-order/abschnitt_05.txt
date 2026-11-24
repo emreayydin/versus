@@ -1,0 +1,20 @@
+Under taxes and costs, Market order and Limit order answer different questions.
+Market order starts with one set of rules, while Limit order starts with another.
+The taxes and costs question looks at the first cost structure for Market order.
+For Limit order, the same question looks at a different cost structure.
+That distinction matters because familiar labels can hide the mechanism.
+An example makes the relationship easier to follow.
+With Market order, the first side of the comparison sets the starting point.
+With Limit order, the second side sets a different starting point.
+Neither label becomes more useful merely because it sounds familiar.
+The words Market order and Limit order describe different positions in the same map.
+A clear map separates the terms before it compares their effects.
+If the question changes, Market order and Limit order can lead to different answers.
+That is why a single number cannot tell the whole story.
+The first term, Market order, needs its own explanation.
+The second term, Limit order, needs its own explanation too.
+Keeping both explanations visible prevents a false shortcut.
+In practice, Market order may appear beside Limit order without being the same thing.
+The comparison works best when the wording stays precise.
+A viewer can then see where Market order ends and Limit order begins.
+The next section can build on that boundary without changing it.
