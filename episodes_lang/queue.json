@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Insurance vs Warranty",
     "Bid vs Ask spread",
     "Loan vs Lease",
     "Yield to maturity vs Coupon rate"
@@ -31,6 +30,7 @@
     "tax-deduction-vs-tax-credit",
     "systematic-vs-unsystematic-risk",
     "checking-account-vs-savings-account",
-    "market-order-vs-limit-order"
+    "market-order-vs-limit-order",
+    "insurance-vs-warranty"
   ]
 }
