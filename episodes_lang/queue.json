@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Bid vs Ask spread",
     "Loan vs Lease",
     "Yield to maturity vs Coupon rate"
   ],
@@ -31,6 +30,7 @@
     "systematic-vs-unsystematic-risk",
     "checking-account-vs-savings-account",
     "market-order-vs-limit-order",
-    "insurance-vs-warranty"
+    "insurance-vs-warranty",
+    "bid-vs-ask-spread"
   ]
 }
