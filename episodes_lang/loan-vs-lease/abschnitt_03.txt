@@ -1,0 +1,20 @@
+Under risk, Loan and Lease answer different questions.
+Loan starts with one set of rules, while Lease starts with another.
+The risk question looks at uncertainty around the first term for Loan.
+For Lease, the same question looks at uncertainty around the second term.
+That distinction matters because familiar labels can hide the mechanism.
+An example makes the relationship easier to follow.
+With Loan, the first side of the comparison sets the starting point.
+With Lease, the second side sets a different starting point.
+Neither label becomes more useful merely because it sounds familiar.
+The words Loan and Lease describe different positions in the same map.
+A clear map separates the terms before it compares their effects.
+If the question changes, Loan and Lease can lead to different answers.
+That is why a single number cannot tell the whole story.
+The first term, Loan, needs its own explanation.
+The second term, Lease, needs its own explanation too.
+Keeping both explanations visible prevents a false shortcut.
+In practice, Loan may appear beside Lease without being the same thing.
+The comparison works best when the wording stays precise.
+A viewer can then see where Loan ends and Lease begins.
+The next section can build on that boundary without changing it.
