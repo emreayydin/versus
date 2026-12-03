@@ -1,7 +1,5 @@
 {
-  "offen": [
-    "Yield to maturity vs Coupon rate"
-  ],
+  "offen": [],
   "used": [
     "stocks-vs-bonds",
     "saving-vs-investing",
@@ -31,6 +29,7 @@
     "market-order-vs-limit-order",
     "insurance-vs-warranty",
     "bid-vs-ask-spread",
-    "loan-vs-lease"
+    "loan-vs-lease",
+    "yield-to-maturity-vs-coupon-rate"
   ]
 }
