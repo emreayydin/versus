@@ -1,5 +1,20 @@
 {
-  "offen": [],
+  "offen": [
+    "Book value vs Market value",
+    "Credit score vs Credit report",
+    "Spot price vs Futures price",
+    "Interest vs Compound interest",
+    "Hedging vs Speculation",
+    "Dollar cost averaging vs Lump sum",
+    "Price vs Value",
+    "Sharpe ratio vs Volatility",
+    "Dividend vs Capital gain",
+    "Gold vs Cash",
+    "Bull market vs Bear market",
+    "Supply vs Demand",
+    "Cash flow vs Profit",
+    "Recession vs Depression"
+  ],
   "used": [
     "stocks-vs-bonds",
     "saving-vs-investing",
@@ -30,6 +45,7 @@
     "insurance-vs-warranty",
     "bid-vs-ask-spread",
     "loan-vs-lease",
-    "yield-to-maturity-vs-coupon-rate"
+    "yield-to-maturity-vs-coupon-rate",
+    "emergency-fund-vs-investment"
   ]
 }
