@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Book value vs Market value",
     "Credit score vs Credit report",
     "Spot price vs Futures price",
     "Interest vs Compound interest",
@@ -46,6 +45,7 @@
     "bid-vs-ask-spread",
     "loan-vs-lease",
     "yield-to-maturity-vs-coupon-rate",
-    "emergency-fund-vs-investment"
+    "emergency-fund-vs-investment",
+    "book-value-vs-market-value"
   ]
 }

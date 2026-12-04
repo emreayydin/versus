@@ -1,0 +1,20 @@
+Under what it actually is, Book value and Market value answer different questions.
+Book value starts with one set of rules, while Market value starts with another.
+The what it actually is question looks at its basic role for Book value.
+For Market value, the same question looks at a different basic role.
+That distinction matters because familiar labels can hide the mechanism.
+An example makes the relationship easier to follow.
+With Book value, the first side of the comparison sets the starting point.
+With Market value, the second side sets a different starting point.
+Neither label becomes more useful merely because it sounds familiar.
+The words Book value and Market value describe different positions in the same map.
+A clear map separates the terms before it compares their effects.
+If the question changes, Book value and Market value can lead to different answers.
+That is why a single number cannot tell the whole story.
+The first term, Book value, needs its own explanation.
+The second term, Market value, needs its own explanation too.
+Keeping both explanations visible prevents a false shortcut.
+In practice, Book value may appear beside Market value without being the same thing.
+The comparison works best when the wording stays precise.
+A viewer can then see where Book value ends and Market value begins.
+The next section can build on that boundary without changing it.
