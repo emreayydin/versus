@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Spot price vs Futures price",
     "Interest vs Compound interest",
     "Hedging vs Speculation",
     "Dollar cost averaging vs Lump sum",
@@ -46,6 +45,7 @@
     "yield-to-maturity-vs-coupon-rate",
     "emergency-fund-vs-investment",
     "book-value-vs-market-value",
-    "credit-score-vs-credit-report"
+    "credit-score-vs-credit-report",
+    "spot-price-vs-futures-price"
   ]
 }
