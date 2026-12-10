@@ -1,0 +1,20 @@
+Under taxes and costs, Interest and Compound interest answer different questions.
+Interest starts with one set of rules, while Compound interest starts with another.
+The taxes and costs question looks at the first cost structure for Interest.
+For Compound interest, the same question looks at a different cost structure.
+That distinction matters because familiar labels can hide the mechanism.
+An example makes the relationship easier to follow.
+With Interest, the first side of the comparison sets the starting point.
+With Compound interest, the second side sets a different starting point.
+Neither label becomes more useful merely because it sounds familiar.
+The words Interest and Compound interest describe different positions in the same map.
+A clear map separates the terms before it compares their effects.
+If the question changes, Interest and Compound interest can lead to different answers.
+That is why a single number cannot tell the whole story.
+The first term, Interest, needs its own explanation.
+The second term, Compound interest, needs its own explanation too.
+Keeping both explanations visible prevents a false shortcut.
+In practice, Interest may appear beside Compound interest without being the same thing.
+The comparison works best when the wording stays precise.
+A viewer can then see where Interest ends and Compound interest begins.
+The next section can build on that boundary without changing it.
