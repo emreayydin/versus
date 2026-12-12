@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Hedging vs Speculation",
     "Dollar cost averaging vs Lump sum",
     "Price vs Value",
     "Sharpe ratio vs Volatility",
@@ -46,6 +45,7 @@
     "book-value-vs-market-value",
     "credit-score-vs-credit-report",
     "spot-price-vs-futures-price",
-    "interest-vs-compound-interest"
+    "interest-vs-compound-interest",
+    "hedging-vs-speculation"
   ]
 }
