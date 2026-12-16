@@ -1,0 +1,20 @@
+Under time, Price and Value answer different questions.
+Price starts with one set of rules, while Value starts with another.
+The time question looks at the first timeline for Price.
+For Value, the same question looks at a different timeline.
+That distinction matters because familiar labels can hide the mechanism.
+An example makes the relationship easier to follow.
+With Price, the first side of the comparison sets the starting point.
+With Value, the second side sets a different starting point.
+Neither label becomes more useful merely because it sounds familiar.
+The words Price and Value describe different positions in the same map.
+A clear map separates the terms before it compares their effects.
+If the question changes, Price and Value can lead to different answers.
+That is why a single number cannot tell the whole story.
+The first term, Price, needs its own explanation.
+The second term, Value, needs its own explanation too.
+Keeping both explanations visible prevents a false shortcut.
+In practice, Price may appear beside Value without being the same thing.
+The comparison works best when the wording stays precise.
+A viewer can then see where Price ends and Value begins.
+The next section can build on that boundary without changing it.
