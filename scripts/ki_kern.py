@@ -23,6 +23,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 ZEITLIMIT = 180
 _katalog = {}
@@ -106,12 +107,28 @@ def _rufe(anbieter, modell, text, temperatur, max_ausgabe):
     return inhalt
 
 
+def _codex(text):
+    import subprocess
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        aus = Path(d) / "a.txt"
+        try:
+            subprocess.run(["codex", "exec", "-m", os.environ["KI_CODEX"], "--skip-git-repo-check", "--ephemeral",
+                            "-s", "read-only", "-o", str(aus), "-"], input=text, text=True, check=True,
+                           timeout=600, cwd=d, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            return aus.read_text(encoding="utf-8")
+        except (subprocess.SubprocessError, OSError) as fehler:
+            raise KeinModell(f"codex: {type(fehler).__name__}") from None
+
+
 def frage(text, rolle="schreiben", temperatur=0.7, max_ausgabe=4000):
     """Ein Aufruf mit Wechsel ueber Modelle und Anbieter.
 
     429: kurz warten (Retry-After, hoechstens 90 s) und bis zu dreimal neu,
     dann naechstes Modell. 5xx/Zeitueberschreitung: sofort naechstes Modell.
     """
+    if os.environ.get("KI_CODEX"):  # auf dem Mac: ChatGPT ueber codex, ohne Gratis-Limits
+        return _codex(text)
     letzter = "kein Anbieter mit Schluessel"
     for anbieter in REIHENFOLGE[rolle]:
         for modell in modelle(anbieter):
