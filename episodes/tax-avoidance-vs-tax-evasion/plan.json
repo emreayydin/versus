@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "slug": "tax-avoidance-vs-tax-evasion",
+  "thema": "Tax avoidance vs Tax evasion",
+  "begriffe": [
+    "Tax avoidance",
+    "Tax evasion"
+  ],
+  "ueberschrift": "Tax Avoidance vs Tax Evasion",
+  "titel": "Tax Avoidance vs Tax Evasion - What's the Difference?",
+  "beschreibung": "Two tax returns illustrate where the law draws the line between tax avoidance and tax evasion.\n\n#shorts #taxavoidance #taxevasion #incometax #taxes\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "tax avoidance",
+    "tax evasion",
+    "income tax",
+    "tax returns"
+  ],
+  "hashtags": [
+    "#taxavoidance",
+    "#taxevasion",
+    "#incometax",
+    "#taxes"
+  ],
+  "thumbnail": {
+    "zeile": "Within the law?",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "runter",
+      "diagramm": null,
+      "wort": "ALLOWED",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          1000,
+          900
+        ],
+        "achse": [
+          "Income reported",
+          "Income taxed"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "ILLEGAL",
+      "stimmung": -0.15,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          1000,
+          900
+        ],
+        "achse": [
+          "Income earned",
+          "Income reported"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": -0.15,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "schere",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

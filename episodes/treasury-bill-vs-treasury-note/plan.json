@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "slug": "treasury-bill-vs-treasury-note",
+  "thema": "Treasury bill vs Treasury note",
+  "begriffe": [
+    "Treasury bill",
+    "Treasury note"
+  ],
+  "ueberschrift": "Treasury Bill vs Treasury Note",
+  "titel": "Treasury Bill vs Treasury Note - What's the Difference?",
+  "beschreibung": "A U.S. Treasury bill pays its stated amount at the end. A U.S. Treasury note pays interest every six months.\n\n#shorts #treasurybills #treasurynotes #governmentdebt\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "Treasury bill vs Treasury note",
+    "Treasury bills",
+    "Treasury notes",
+    "US government debt"
+  ],
+  "hashtags": [
+    "#treasurybills",
+    "#treasurynotes",
+    "#governmentdebt"
+  ],
+  "thumbnail": {
+    "zeile": "when cash arrives",
+    "zahl": null,
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "bank",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          95,
+          100
+        ],
+        "achse": [
+          "You pay",
+          "You get back"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "GAP",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "INTEREST",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}
