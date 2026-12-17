@@ -12,6 +12,7 @@ Neue Skripte landen in scripts/skript_bank_neu.py.
 import argparse
 import os
 import sys
+import time
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
@@ -24,6 +25,9 @@ NEU_DATEI = HIER / "skript_bank_neu.py"
 ZIEL = int(os.environ.get("SKRIPT_ZIEL", "21"))
 PRO_LAUF = int(os.environ.get("PRO_LAUF", "6"))
 MAX_THEMEN = 40
+# 17.12.2026: GitHub brach den Lauf seit Wochen nach 60 min ab, BEVOR gespeichert
+# wurde (Gratis-Limits = lange Wartezeiten). Deshalb selbst rechtzeitig aufhoeren.
+ZEITBUDGET_S = int(os.environ.get("ZEITBUDGET_MIN", "45")) * 60
 
 # Eigener Themenvorrat fuer den Nachfueller (Kanal-Agent 16.11.2026): Die
 # Warteschlange war leer und local_versus.new_topics() lieferte nichts mehr,
@@ -90,8 +94,12 @@ def main():
     except ImportError:
         SKRIPTE_NEU = []
     neu, verworfen = [], 0
+    start = time.monotonic()
     for thema in themen[:MAX_THEMEN]:
         if len(neu) >= fehlend:
+            break
+        if time.monotonic() - start > ZEITBUDGET_S:
+            print("Zeitbudget erreicht, Rest beim naechsten Lauf")
             break
         print(f"Thema: {thema}")
         try:
@@ -129,12 +137,12 @@ def main():
         folge.pop("wikipedia", None)
         folge["thema"] = thema
         neu.append(folge)
-        print("  + aufgenommen")
-
-    if neu:
+        # sofort sichern: auch ein Abbruch verliert dann nichts
         g.schreibe_modul(NEU_DATEI, "SKRIPTE_NEU", list(SKRIPTE_NEU) + neu,
                          "Automatisch geschriebene, gegen Wikipedia gepruefte Vergleichsskripte "
                          "(scripts/skript_bank_nachfuellen.py). Nicht von Hand ordnen.")
+        print("  + aufgenommen")
+
     print(f"Ergebnis: {len(neu)} neu, {verworfen} verworfen, "
           f"noch fehlend {max(0, fehlend - len(neu))}")
     g.bericht("The Difference Money", len(frisch), len(neu), fehlend, 6, 3)
