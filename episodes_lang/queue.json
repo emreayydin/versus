@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Sharpe ratio vs Volatility",
     "Dividend vs Capital gain",
     "Gold vs Cash",
     "Bull market vs Bear market",
@@ -46,6 +45,7 @@
     "interest-vs-compound-interest",
     "hedging-vs-speculation",
     "dollar-cost-averaging-vs-lump-sum",
-    "price-vs-value"
+    "price-vs-value",
+    "sharpe-ratio-vs-volatility"
   ]
 }
