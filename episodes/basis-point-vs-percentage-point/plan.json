@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "slug": "basis-point-vs-percentage-point",
+  "thema": "Basis point vs Percentage point",
+  "begriffe": [
+    "Basis point",
+    "Percentage point"
+  ],
+  "ueberschrift": "Basis Point vs Percentage Point",
+  "titel": "Basis Point vs Percentage Point - What's the Difference?",
+  "beschreibung": "A rise from ten percent to eleven percent is both a hundred basis points and one percentage point.\n\n#shorts #basispoints #percentagepoints #interestrates\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "basis points",
+    "percentage points",
+    "interest rates",
+    "rate changes"
+  ],
+  "hashtags": [
+    "#basispoints",
+    "#percentagepoints",
+    "#interestrates"
+  ],
+  "thumbnail": {
+    "zeile": "one rise, two counts",
+    "zahl": "100",
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "hoch",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "HUNDREDTH",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          10,
+          11
+        ],
+        "achse": [
+          "Before",
+          "After"
+        ],
+        "einheit": "%"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "ONE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "hoch",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Your loan rate went up once, so why are there two numbers for the increase?
+Both make sense once you see how the rise is counted.
+A basis point is a change of one hundredth in the number before the percent sign.
+A rise of a hundred basis points takes your rate from ten percent to eleven percent.
+A percentage point is a change of one whole unit in that same number.
+So that same rise counts as one percentage point.
+The difference is that basis points count in smaller steps than percentage points.
+You often see basis points in reports on small changes in interest rates.
+Either way, your rate has moved the same distance.

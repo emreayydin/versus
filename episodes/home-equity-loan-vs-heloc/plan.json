@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "slug": "home-equity-loan-vs-heloc",
+  "thema": "Home equity loan vs HELOC",
+  "begriffe": [
+    "Home equity loan",
+    "HELOC"
+  ],
+  "ueberschrift": "Home Equity Loan vs HELOC",
+  "titel": "Home Equity Loan vs HELOC - What's the Difference?",
+  "beschreibung": "A home equity loan gives you the full amount up front. A home equity line of credit lets you choose when to borrow within a set limit.\n\n#shorts #homeequityloan #heloc #homeequity #personalfinance\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "home equity loan vs HELOC",
+    "home equity loan",
+    "HELOC",
+    "home equity line of credit"
+  ],
+  "hashtags": [
+    "#homeequityloan",
+    "#heloc",
+    "#homeequity",
+    "#personalfinance"
+  ],
+  "thumbnail": {
+    "zeile": "all at once?",
+    "zahl": null,
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "haus",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "ONCE",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "LIMIT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "AGAIN",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          6000,
+          4000
+        ],
+        "achse": [
+          "Now",
+          "Later"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.15,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "haus",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

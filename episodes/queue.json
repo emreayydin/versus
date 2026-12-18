@@ -1,5 +1,13 @@
 {
-  "offen": [],
+  "offen": [
+    "Defined benefit vs Defined contribution",
+    "Price-to-book vs Price-to-earnings",
+    "Actual cash value vs Replacement cost",
+    "Annualized return vs Cumulative return",
+    "Money market account vs Money market fund",
+    "Spot rate vs Forward rate",
+    "Severance pay vs Unemployment benefits"
+  ],
   "used": [
     "stocks-vs-bonds",
     "saving-vs-investing",
@@ -259,6 +267,8 @@
     "time-value-vs-intrinsic-value",
     "personal-loan-vs-line-of-credit",
     "tax-avoidance-vs-tax-evasion",
-    "treasury-bill-vs-treasury-note"
+    "treasury-bill-vs-treasury-note",
+    "home-equity-loan-vs-heloc",
+    "basis-point-vs-percentage-point"
   ]
 }
