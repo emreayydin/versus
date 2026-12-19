@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "slug": "payroll-tax-vs-income-tax",
+  "thema": "Payroll tax vs Income tax",
+  "begriffe": [
+    "Payroll tax",
+    "Income tax"
+  ],
+  "ueberschrift": "Payroll Tax vs Income Tax",
+  "titel": "Payroll Tax vs Income Tax - What's the Difference?",
+  "beschreibung": "Payroll tax is tied to wages. Income tax can also cover investment earnings. In some tax systems, income tax taken from your paycheck also counts as a payroll tax.\n\n#shorts #payrolltax #incometax #taxableincome\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "payroll tax",
+    "income tax",
+    "taxable income",
+    "paycheck taxes"
+  ],
+  "hashtags": [
+    "#payrolltax",
+    "#incometax",
+    "#taxableincome"
+  ],
+  "thumbnail": {
+    "zeile": "what gets taxed",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "WAGES",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "INCOME",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          100,
+          20
+        ],
+        "achse": [
+          "Wages",
+          "Investment income"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "balken",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

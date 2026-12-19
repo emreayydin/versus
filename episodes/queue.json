@@ -1,5 +1,10 @@
 {
   "offen": [
+    "Free float vs Shares outstanding",
+    "Estate tax vs Inheritance tax",
+    "Surge pricing vs Price gouging",
+    "Arithmetic mean return vs Geometric mean return",
+    "Chapter 7 vs Chapter 13 bankruptcy",
     "Defined benefit vs Defined contribution",
     "Price-to-book vs Price-to-earnings",
     "Actual cash value vs Replacement cost",
@@ -269,6 +274,9 @@
     "tax-avoidance-vs-tax-evasion",
     "treasury-bill-vs-treasury-note",
     "home-equity-loan-vs-heloc",
-    "basis-point-vs-percentage-point"
+    "basis-point-vs-percentage-point",
+    "payroll-tax-vs-income-tax",
+    "biweekly-pay-vs-semimonthly-pay",
+    "appraisal-vs-home-inspection"
   ]
 }

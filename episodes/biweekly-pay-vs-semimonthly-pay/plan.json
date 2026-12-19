@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "slug": "biweekly-pay-vs-semimonthly-pay",
+  "thema": "Biweekly pay vs Semimonthly pay",
+  "begriffe": [
+    "Biweekly pay",
+    "Semimonthly pay"
+  ],
+  "ueberschrift": "Biweekly Pay vs Semimonthly Pay",
+  "titel": "Biweekly Pay vs Semimonthly Pay - What's the Difference?",
+  "beschreibung": "One June calendar shows how two pay schedules can start on the same day and end the month a paycheck apart. [Pay schedule definitions](https://en.wikipedia.org/wiki/Payroll#Frequency)\n\n#shorts #biweeklypay #semimonthlypay #payroll\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "biweekly pay",
+    "semimonthly pay",
+    "pay schedules",
+    "paydays"
+  ],
+  "hashtags": [
+    "#biweeklypay",
+    "#semimonthlypay",
+    "#payroll"
+  ],
+  "thumbnail": {
+    "zeile": "a third payday",
+    "zahl": null,
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "WEEKS",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "29",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "MONTH",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "15",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          3,
+          2
+        ],
+        "achse": [
+          "Biweekly",
+          "Semimonthly"
+        ],
+        "einheit": "paydays"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

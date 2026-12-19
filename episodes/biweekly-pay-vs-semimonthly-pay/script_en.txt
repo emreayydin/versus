@@ -1,0 +1,9 @@
+How can two pay schedules start together and end up one paycheck apart?
+One month on the calendar shows where the dates split.
+Biweekly pay comes every two weeks.
+If you're paid June first, your next paydays are the fifteenth and twenty-ninth.
+Semimonthly pay comes twice a month.
+If your paydays are the first and fifteenth, that second check is your last one in June.
+The difference is that biweekly sets the gap between paydays and semimonthly sets the monthly count.
+For a bill due at the end of June, the two schedules put your last paycheck on different days.
+In this example, June has three biweekly paydays and two semimonthly paydays.
