@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "slug": "zero-coupon-bond-vs-coupon-bond",
+  "thema": "Zero-coupon bond vs Coupon bond",
+  "begriffe": [
+    "Zero-coupon bond",
+    "Coupon bond"
+  ],
+  "ueberschrift": "Zero-coupon bond vs Coupon bond",
+  "titel": "Zero-Coupon Bond vs Coupon Bond - What's the Difference?",
+  "beschreibung": "A zero-coupon bond pays once at maturity. A coupon bond pays regular interest and repays its face value at maturity.\n\n#shorts #zerocouponbond #couponbond #bonds #bondinterest\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "zero coupon bond",
+    "coupon bond",
+    "bond interest",
+    "bond maturity"
+  ],
+  "hashtags": [
+    "#zerocouponbond",
+    "#couponbond",
+    "#bonds",
+    "#bondinterest"
+  ],
+  "thumbnail": {
+    "zeile": "paid while you wait",
+    "zahl": null,
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "ONCE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "FACE VALUE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "COUPONS",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          0,
+          50
+        ],
+        "achse": [
+          "Zero-coupon",
+          "Coupon"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "WHEN",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

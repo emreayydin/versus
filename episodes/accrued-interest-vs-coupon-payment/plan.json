@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "slug": "accrued-interest-vs-coupon-payment",
+  "thema": "Accrued interest vs Coupon payment",
+  "begriffe": [
+    "Accrued interest",
+    "Coupon payment"
+  ],
+  "ueberschrift": "Accrued Interest vs Coupon Payment",
+  "titel": "Accrued Interest vs Coupon Payment - What's the Difference?",
+  "beschreibung": "Accrued interest and coupon payments on a bond, including what happens when you sell between payment dates.\n\n#shorts #accruedinterest #couponpayment #bonds\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "accrued interest",
+    "coupon payment",
+    "bond interest",
+    "bond coupon"
+  ],
+  "hashtags": [
+    "#accruedinterest",
+    "#couponpayment",
+    "#bonds"
+  ],
+  "thumbnail": {
+    "zeile": "earned before payday",
+    "zahl": null,
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "kurve",
+      "diagramm": null,
+      "wort": "EARNED",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "PAID",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          25,
+          50
+        ],
+        "achse": [
+          "Half-year interest",
+          "Yearly coupon"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}

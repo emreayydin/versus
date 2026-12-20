@@ -1,0 +1,10 @@
+You're due the same amount at the end, so why do your payments look different?
+Each bond is a promise to repay you, and the payment dates hold the answer.
+A zero-coupon bond pays once at maturity, its due date.
+You get its face value, the amount it promises to repay.
+A coupon bond pays you interest, which comes in regular payments called coupons.
+It also repays its face value at maturity.
+Say both repay a thousand dollars, with yearly interest payments of zero on one and fifty on the other.
+The difference is timing, since only the coupon bond pays you while you wait.
+That matters if you're counting on money coming in before repayment.
+The same final repayment can come with different payment schedules.

@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "slug": "cash-value-vs-face-value",
+  "thema": "Cash value vs Face value",
+  "begriffe": [
+    "Cash Value",
+    "Face Value"
+  ],
+  "ueberschrift": "Cash Value vs Face Value",
+  "titel": "Cash Value vs Face Value - What's the Difference?",
+  "beschreibung": "Learn how cash value and face value work differently in life insurance policies.\n\n#shorts #insurance #personalfinance #lifeinsurance #money\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "cash value",
+    "face value",
+    "life insurance",
+    "finance"
+  ],
+  "hashtags": [
+    "#insurance",
+    "#personalfinance",
+    "#lifeinsurance",
+    "#money"
+  ],
+  "thumbnail": {
+    "zeile": "living vs payout",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "TWO VALUES",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "kurve",
+      "diagramm": null,
+      "wort": "CASH VALUE",
+      "stimmung": 0.5,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": "USE IT",
+      "stimmung": 0.5,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": "schere",
+      "diagramm": null,
+      "wort": "FEES",
+      "stimmung": -0.5,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "FACE VALUE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "PAYOUT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "DIFFERENCE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "LIFETIME",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "jubeln",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.8,
+      "haare": false
+    }
+  ]
+}

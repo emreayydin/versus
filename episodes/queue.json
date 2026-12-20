@@ -1,5 +1,10 @@
 {
   "offen": [
+    "Dark pool vs Stock exchange",
+    "Leveraged buyout vs Merger",
+    "Coinsurance vs Copay",
+    "Out-of-pocket maximum vs Deductible",
+    "Repo rate vs Reverse repo rate",
     "Free float vs Shares outstanding",
     "Estate tax vs Inheritance tax",
     "Surge pricing vs Price gouging",
@@ -277,6 +282,9 @@
     "basis-point-vs-percentage-point",
     "payroll-tax-vs-income-tax",
     "biweekly-pay-vs-semimonthly-pay",
-    "appraisal-vs-home-inspection"
+    "appraisal-vs-home-inspection",
+    "cash-value-vs-face-value",
+    "zero-coupon-bond-vs-coupon-bond",
+    "accrued-interest-vs-coupon-payment"
   ]
 }
