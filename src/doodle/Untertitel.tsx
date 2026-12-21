@@ -47,8 +47,8 @@ export const Untertitel: React.FC<{
   let vorrat = words;
   if (saetze?.length) {
     const g =
-      [...saetze].reverse().find((x) => t >= x.start - 0.25) ?? saetze[0];
-    const drin = words.filter((w) => w.start >= g.start - 0.25 && w.start <= g.end + 0.25);
+      [...saetze].reverse().find((x) => t >= x.start - 0.035) ?? saetze[0];
+    const drin = words.filter((w) => (w.start+w.end)/2 >= g.start - 0.035 && (w.start+w.end)/2 < g.end + 0.035);
     if (drin.length) vorrat = drin;
   }
 
@@ -61,10 +61,18 @@ export const Untertitel: React.FC<{
 
   // Das Fenster springt blockweise, nicht Wort fuer Wort - sonst wandert
   // die Zeile staendig und das Auge kommt nicht zur Ruhe.
-  const block = Math.floor(i / FENSTER);
-  const sicht = vorrat.slice(block * FENSTER, block * FENSTER + FENSTER);
+  const chunks: Wort[][] = [];
+  for (const w of vorrat) {
+    const row=chunks[chunks.length-1];
+    const prev=row?.[row.length-1];
+    if (!prev || row.length>=FENSTER || /[.!?;:]$/.test(prev.word) ||
+        w.start-prev.end>.32 || [...row,w].map(x=>x.word).join(" ").length>23) chunks.push([w]);
+    else row.push(w);
+  }
+  const sicht = chunks.find(row=>row.includes(vorrat[i]))!;
+  if (t>sicht[sicht.length-1].end+.42 || t<sicht[0].start-.09) return null;
 
-  const auf = interpolate(t - vorrat[block * FENSTER].start, [0, 0.1], [0.4, 1], {
+  const auf = interpolate(t - sicht[0].start, [0, 0.08], [0.85, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -79,7 +87,7 @@ export const Untertitel: React.FC<{
         gap: `${groesse * 0.18}px ${groesse * 0.26}px`,
         fontFamily: SANS,
         fontWeight: 900,
-        fontSize: groesse,
+        fontSize: groesse * Math.min(1, 15 / Math.max(...sicht.map(w=>w.word.length),1)),
         lineHeight: 1.12,
         opacity: auf,
         padding: `0 ${rand ?? groesse * 0.5}px`,
