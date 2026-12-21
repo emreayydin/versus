@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Gold vs Cash",
     "Bull market vs Bear market",
     "Supply vs Demand",
     "Cash flow vs Profit",
@@ -46,6 +45,7 @@
     "dollar-cost-averaging-vs-lump-sum",
     "price-vs-value",
     "sharpe-ratio-vs-volatility",
-    "dividend-vs-capital-gain"
+    "dividend-vs-capital-gain",
+    "gold-vs-cash"
   ]
 }
