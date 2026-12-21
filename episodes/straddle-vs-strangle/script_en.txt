@@ -1,0 +1,9 @@
+You expect a big price move, but you do not know the direction.
+You can use two different strategies to bet on that volatility.
+A straddle involves buying a call and a put at the same strike price.
+If the stock price moves far from that single price, you profit.
+A strangle uses a call and a put with different strike prices.
+This means the stock must move even further to reach profitability.
+The difference is the strike price used for the two options.
+The choice depends on how much movement you expect.
+One requires less movement, while the other requires more.

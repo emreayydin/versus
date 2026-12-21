@@ -285,6 +285,8 @@
     "appraisal-vs-home-inspection",
     "cash-value-vs-face-value",
     "zero-coupon-bond-vs-coupon-bond",
-    "accrued-interest-vs-coupon-payment"
+    "accrued-interest-vs-coupon-payment",
+    "straddle-vs-strangle",
+    "vega-vs-gamma"
   ]
 }
