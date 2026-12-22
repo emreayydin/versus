@@ -26,7 +26,7 @@ import lipsync
 TICKS_PER_SECOND = 10_000_000
 
 
-async def synth(text: str, voice: str, rate: str, pitch: str,
+async def _stream_once(text: str, voice: str, rate: str, pitch: str,
                 mp3_path: pathlib.Path) -> list[dict]:
     communicate = edge_tts.Communicate(
         text, voice, rate=rate, pitch=pitch, boundary="WordBoundary"
@@ -45,6 +45,26 @@ async def synth(text: str, voice: str, rate: str, pitch: str,
                     "end": round(start + dur, 4),
                 })
     return words
+
+
+async def synth(text, voice, rate, pitch, mp3_path):
+    """Retry a closed speech stream without keeping incomplete audio or word timings."""
+    part = mp3_path.with_suffix(".mp3.part")
+    for attempt in range(4):
+        try:
+            words = await asyncio.wait_for(
+                _stream_once(text, voice, rate, pitch, part), timeout=135)
+            if not words or part.stat().st_size < 512:
+                raise RuntimeError("Missing MP3 or word timings")
+            part.replace(mp3_path)
+            return words
+        except (OSError, RuntimeError, asyncio.TimeoutError, edge_tts.exceptions.EdgeTTSException) as exc:
+            if attempt == 3:
+                raise
+            print(f"TTS: {type(exc).__name__}, retry {attempt+1}/3", flush=True)
+            await asyncio.sleep(4 * 2**attempt)
+        finally:
+            part.unlink(missing_ok=True)
 
 
 def main():

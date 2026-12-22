@@ -89,9 +89,13 @@ jobs:
           NAME="sammelfolge-$(date -u +%Y%m%d)"
           # Kein Anthropic-Schlüssel nötig: das neue Langformat wird lokal
           # aus der kuratierten Vergleichsvorlage erzeugt.
+          # Only restore the topic before publish. Never retry an ambiguous upload.
+          cp episodes_lang/queue.json "$RUNNER_TEMP/queue-before-render.json"
+          trap 'cp "$RUNNER_TEMP/queue-before-render.json" episodes_lang/queue.json' EXIT
           ./venv/bin/python scripts/versus_long_gen.py --next
           SLUG=$(./venv/bin/python -c "import json,pathlib; print(json.loads(pathlib.Path('episodes_lang/queue.json').read_text())['used'][-1])")
           ./venv/bin/python scripts/make_versus_long.py --episode "$SLUG"
+          trap - EXIT
           ./venv/bin/python scripts/publish.py --episode "$SLUG" --lang en \
             --publish --privacy "$PRIVACY"
           ./venv/bin/python scripts/day_guard.py --mark --name sammelfolge
