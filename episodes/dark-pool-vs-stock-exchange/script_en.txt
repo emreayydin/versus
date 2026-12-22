@@ -1,0 +1,9 @@
+Why might you see one offer for a share while another at the same price stays hidden?
+The answer depends on where each buyer sends their offer.
+A dark pool is a private place to buy and sell shares.
+There, an offer of ten dollars for a share stays private.
+A stock exchange is a market where members buy and sell shares.
+Another offer at that price could appear on the exchange's public list.
+The difference is whether the public can see the offer before the trade.
+That matters when a firm wants to trade many shares without moving the price.
+The same share can change hands in either place.

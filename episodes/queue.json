@@ -1,8 +1,5 @@
 {
   "offen": [
-    "Dark pool vs Stock exchange",
-    "Leveraged buyout vs Merger",
-    "Coinsurance vs Copay",
     "Out-of-pocket maximum vs Deductible",
     "Repo rate vs Reverse repo rate",
     "Free float vs Shares outstanding",
@@ -287,6 +284,9 @@
     "zero-coupon-bond-vs-coupon-bond",
     "accrued-interest-vs-coupon-payment",
     "straddle-vs-strangle",
-    "vega-vs-gamma"
+    "vega-vs-gamma",
+    "dark-pool-vs-stock-exchange",
+    "leveraged-buyout-vs-merger",
+    "coinsurance-vs-copay"
   ]
 }

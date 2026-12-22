@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "slug": "dark-pool-vs-stock-exchange",
+  "thema": "Dark pool vs Stock exchange",
+  "begriffe": [
+    "Dark pool",
+    "Stock exchange"
+  ],
+  "ueberschrift": "Dark Pool vs Stock Exchange",
+  "titel": "Dark Pool vs Stock Exchange - What's the Difference?",
+  "beschreibung": "Two offers at the same price show how dark pools and stock exchanges differ in what you can see before a trade.\n\n#shorts #darkpool #stockexchange #stocktrading #markettransparency\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "dark pool",
+    "stock exchange",
+    "dark pool vs stock exchange",
+    "stock trading",
+    "market transparency"
+  ],
+  "hashtags": [
+    "#darkpool",
+    "#stockexchange",
+    "#stocktrading",
+    "#markettransparency"
+  ],
+  "thumbnail": {
+    "zeile": "who sees the offer",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "balken",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "PRIVATE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "PUBLIC",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}

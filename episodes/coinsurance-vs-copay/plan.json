@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "slug": "coinsurance-vs-copay",
+  "thema": "Coinsurance vs Copay",
+  "begriffe": [
+    "Coinsurance",
+    "Copay"
+  ],
+  "ueberschrift": "Coinsurance vs Copay",
+  "titel": "Coinsurance vs Copay - What's the Difference?",
+  "beschreibung": "Coinsurance and copays both represent your share of medical costs, but they work under completely different rules.\n\n#shorts #insurance #healthinsurance #coinsurance #copay\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "coinsurance",
+    "copay",
+    "health insurance",
+    "copayment",
+    "out of pocket",
+    "deductible"
+  ],
+  "hashtags": [
+    "#insurance",
+    "#healthinsurance",
+    "#coinsurance",
+    "#copay"
+  ],
+  "thumbnail": {
+    "zeile": "fee or percent",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "FIXED",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "PERCENT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          80,
+          20
+        ],
+        "achse": [
+          "Insurer",
+          "You"
+        ],
+        "einheit": "%"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.2,
+      "haare": false
+    }
+  ]
+}

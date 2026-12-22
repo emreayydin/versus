@@ -1,0 +1,114 @@
+{
+  "version": 2,
+  "slug": "leveraged-buyout-vs-merger",
+  "thema": "Leveraged buyout vs Merger",
+  "begriffe": [
+    "Leveraged buyout",
+    "Merger"
+  ],
+  "ueberschrift": "Leveraged Buyout vs Merger",
+  "titel": "Leveraged Buyout vs Merger - What's the Difference?",
+  "beschreibung": "How borrowed money funds a leveraged buyout and what it means for two companies to merge.\n\n#shorts #leveragedbuyout #mergers #corporatefinance\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "leveraged buyout",
+    "merger",
+    "leveraged buyout vs merger",
+    "lbo",
+    "mergers and acquisitions"
+  ],
+  "hashtags": [
+    "#leveragedbuyout",
+    "#mergers",
+    "#corporatefinance"
+  ],
+  "thumbnail": {
+    "zeile": "How buyers pay",
+    "zahl": null,
+    "icon": "muenze"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "balken",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "BORROWED",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          80,
+          20
+        ],
+        "achse": [
+          "Borrowed",
+          "Own money"
+        ],
+        "einheit": "$M"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "COMBINE",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}
