@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Bull market vs Bear market",
     "Supply vs Demand",
     "Cash flow vs Profit",
     "Recession vs Depression"
@@ -46,6 +45,7 @@
     "price-vs-value",
     "sharpe-ratio-vs-volatility",
     "dividend-vs-capital-gain",
-    "gold-vs-cash"
+    "gold-vs-cash",
+    "bull-market-vs-bear-market"
   ]
 }
