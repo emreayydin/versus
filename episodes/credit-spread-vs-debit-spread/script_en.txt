@@ -1,0 +1,11 @@
+One involves paying money upfront, while the other involves receiving it.
+This determines how you enter an options position.
+In a debit spread, you buy one option and sell another at the same time.
+You pay a net premium because the option you buy costs more than the one you sell.
+You want the price of the options to widen to make a profit.
+A credit spread works the opposite way.
+You sell an option for a higher price than the one you buy.
+This results in a net credit, meaning money is added to your account immediately.
+The real difference is the direction of the initial cash flow.
+This choice dictates whether you are a net buyer or a net seller.
+It changes your starting position before the market even moves.

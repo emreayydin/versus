@@ -1,0 +1,110 @@
+{
+  "version": 2,
+  "slug": "sovereign-wealth-fund-vs-pension-fund",
+  "thema": "Sovereign wealth fund vs Pension fund",
+  "begriffe": [
+    "Sovereign Wealth Fund",
+    "Pension Fund"
+  ],
+  "ueberschrift": "Sovereign Wealth Fund vs Pension Fund",
+  "titel": "Sovereign Wealth Fund vs Pension Fund - What's the Difference?",
+  "beschreibung": "An explanation of the difference between state-owned investment funds and retirement funds.\n\n#shorts #sovereignwealthfund #pensionfund #economics\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "#sovereignwealthfund",
+    "#pensionfund",
+    "#economics",
+    "#finance"
+  ],
+  "hashtags": [
+    "#sovereignwealthfund",
+    "#pensionfund",
+    "#economics"
+  ],
+  "thumbnail": {
+    "zeile": "who owns the wealth",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "bank",
+      "diagramm": null,
+      "wort": "STATE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "jubeln",
+      "icon": "kurve",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "PURPOSE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "balken",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}
