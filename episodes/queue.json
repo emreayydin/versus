@@ -1,8 +1,5 @@
 {
   "offen": [
-    "Out-of-pocket maximum vs Deductible",
-    "Repo rate vs Reverse repo rate",
-    "Free float vs Shares outstanding",
     "Estate tax vs Inheritance tax",
     "Surge pricing vs Price gouging",
     "Arithmetic mean return vs Geometric mean return",
@@ -289,6 +286,9 @@
     "leveraged-buyout-vs-merger",
     "coinsurance-vs-copay",
     "sovereign-wealth-fund-vs-pension-fund",
-    "credit-spread-vs-debit-spread"
+    "credit-spread-vs-debit-spread",
+    "out-of-pocket-maximum-vs-deductible",
+    "repo-rate-vs-reverse-repo-rate",
+    "free-float-vs-shares-outstanding"
   ]
 }

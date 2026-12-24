@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "slug": "repo-rate-vs-reverse-repo-rate",
+  "thema": "Repo rate vs Reverse repo rate",
+  "begriffe": [
+    "Repo rate",
+    "Reverse repo rate"
+  ],
+  "ueberschrift": "Repo Rate vs Reverse Repo Rate",
+  "titel": "Repo Rate vs Reverse Repo Rate - What's the Difference?",
+  "beschreibung": "Learn how repo rates and reverse repo rates work, and why the exact same transaction has two opposite names.\n\n#shorts #reporate #reverserepo #centralbanks #finance\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "repo rate",
+    "reverse repo",
+    "central banks",
+    "finance"
+  ],
+  "hashtags": [
+    "#reporate",
+    "#reverserepo",
+    "#centralbanks",
+    "#finance"
+  ],
+  "thumbnail": {
+    "zeile": "same deal two sides",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "bank",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "SELLER",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "BORROW",
+      "stimmung": 0.5,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "BUYER",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "jubeln",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "LEND",
+      "stimmung": 0.8,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "VIEWPOINT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "bank",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.3,
+      "haare": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Two bankers can look at the exact same deal and call it two opposite names.
+It comes down to who is borrowing the cash and who is holding the security.
+In a repo, you sell a security today and promise to buy it back later at a higher price.
+That price gap creates the repo rate, which acts as the interest rate on the borrowed money.
+In a reverse repo, you are on the buyer side, providing cash and receiving the security.
+You earn the reverse repo rate when you sell that security back at the higher agreed price.
+The real difference is simply whether you view the trade as the borrower or the lender.
+Central banks use these trades to add cash reserves to the banking system or drain them away.
+It is the exact same agreement, named entirely by where you stand at the table.

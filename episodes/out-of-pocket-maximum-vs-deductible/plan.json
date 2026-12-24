@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "slug": "out-of-pocket-maximum-vs-deductible",
+  "thema": "Out-of-pocket maximum vs Deductible",
+  "begriffe": [
+    "Deductible",
+    "Out-of-pocket maximum"
+  ],
+  "ueberschrift": "Deductible vs Out-of-Pocket Max",
+  "titel": "Deductible vs Out-of-Pocket Maximum - What's the Difference?",
+  "beschreibung": "Learn the mechanical difference between a health insurance deductible and an out-of-pocket maximum.\n\n#shorts #insurance #deductible #personalfinance #healthcare\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "insurance",
+    "deductible",
+    "out of pocket maximum",
+    "healthcare",
+    "economics"
+  ],
+  "hashtags": [
+    "#insurance",
+    "#deductible",
+    "#personalfinance",
+    "#healthcare"
+  ],
+  "thumbnail": {
+    "zeile": "start vs ceiling",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "DEDUCTIBLE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "1500",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "hoch",
+      "diagramm": null,
+      "wort": "MAXIMUM",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": "runter",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.2,
+      "haare": false
+    }
+  ]
+}

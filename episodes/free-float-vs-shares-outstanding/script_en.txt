@@ -1,0 +1,9 @@
+How can you look up one company and find two different share counts?
+One example shows you why.
+Free float counts the shares the public can trade.
+It excludes locked-in shares, the ones kept off the public market.
+Shares outstanding are all the company's shares held by investors.
+If three million of ten million outstanding shares are locked in, seven million are free to trade.
+The difference is that free float is the part of shares outstanding the public can trade.
+At the same price per share, those counts give you different total values.
+Both numbers make sense because one group is part of the other.
