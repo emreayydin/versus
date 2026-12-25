@@ -1,6 +1,5 @@
 {
   "offen": [
-    "Estate tax vs Inheritance tax",
     "Surge pricing vs Price gouging",
     "Arithmetic mean return vs Geometric mean return",
     "Chapter 7 vs Chapter 13 bankruptcy",
@@ -289,6 +288,8 @@
     "credit-spread-vs-debit-spread",
     "out-of-pocket-maximum-vs-deductible",
     "repo-rate-vs-reverse-repo-rate",
-    "free-float-vs-shares-outstanding"
+    "free-float-vs-shares-outstanding",
+    "interest-only-mortgage-vs-repayment-mortgage",
+    "estate-tax-vs-inheritance-tax"
   ]
 }

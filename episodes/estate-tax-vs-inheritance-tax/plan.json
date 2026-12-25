@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "slug": "estate-tax-vs-inheritance-tax",
+  "thema": "Estate tax vs Inheritance tax",
+  "begriffe": [
+    "Estate tax",
+    "Inheritance tax"
+  ],
+  "ueberschrift": "Estate Tax vs Inheritance Tax",
+  "titel": "Estate Tax vs Inheritance Tax - What's the Difference?",
+  "beschreibung": "A hundred-dollar example shows how estate tax applies to what someone leaves behind and inheritance tax applies to the person who receives it.\n\n#shorts #estatetax #inheritancetax #taxes\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "estate tax",
+    "inheritance tax",
+    "estate tax vs inheritance tax"
+  ],
+  "hashtags": [
+    "#estatetax",
+    "#inheritancetax",
+    "#taxes"
+  ],
+  "thumbnail": {
+    "zeile": "who gets taxed",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": "ESTATE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "YOU",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": "UK",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}
