@@ -1,0 +1,10 @@
+How can you be up on average and still end with the same ten dollars?
+Two ways of averaging the same years explain it.
+For the arithmetic mean return, you add yearly percentage changes and divide by the number of years.
+Up a hundred percent one year, then down fifty percent the next, averages twenty-five percent.
+The geometric mean return is the steady yearly rate that would give you the same final balance.
+Ten dollars becomes twenty, then drops back to ten.
+That's zero percent a year.
+The difference is averaging yearly changes versus finding the steady rate that matches total growth.
+It matters when you read a yearly average and want to know what happened to the money.
+You can be up on average and flat overall.

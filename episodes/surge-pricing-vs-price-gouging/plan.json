@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "slug": "surge-pricing-vs-price-gouging",
+  "thema": "Surge pricing vs Price gouging",
+  "begriffe": [
+    "Surge pricing",
+    "Price gouging"
+  ],
+  "ueberschrift": "Surge Pricing vs Price Gouging",
+  "titel": "Surge Pricing vs Price Gouging - What's the Difference?",
+  "beschreibung": "Surge pricing follows demand. Price gouging describes an increase seen as far above what's fair. The same price jump can draw both labels.\n\n#shorts #surgepricing #pricegouging #economics\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "surge pricing",
+    "price gouging",
+    "dynamic pricing",
+    "economics",
+    "pricing strategies"
+  ],
+  "hashtags": [
+    "#surgepricing",
+    "#pricegouging",
+    "#economics"
+  ],
+  "thumbnail": {
+    "zeile": "one jump, two labels",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "hoch",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "korb",
+      "diagramm": null,
+      "wort": "DEMAND",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": "UNFAIR",
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "achselzucken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "korb",
+      "diagramm": null,
+      "wort": "ESSENTIALS",
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "BOTH",
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

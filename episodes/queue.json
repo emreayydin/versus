@@ -1,8 +1,5 @@
 {
   "offen": [
-    "Surge pricing vs Price gouging",
-    "Arithmetic mean return vs Geometric mean return",
-    "Chapter 7 vs Chapter 13 bankruptcy",
     "Defined benefit vs Defined contribution",
     "Price-to-book vs Price-to-earnings",
     "Actual cash value vs Replacement cost",
@@ -290,6 +287,9 @@
     "repo-rate-vs-reverse-repo-rate",
     "free-float-vs-shares-outstanding",
     "interest-only-mortgage-vs-repayment-mortgage",
-    "estate-tax-vs-inheritance-tax"
+    "estate-tax-vs-inheritance-tax",
+    "surge-pricing-vs-price-gouging",
+    "arithmetic-mean-return-vs-geometric-mean-return",
+    "chapter-7-vs-chapter-13-bankruptcy"
   ]
 }

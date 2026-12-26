@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "slug": "chapter-7-vs-chapter-13-bankruptcy",
+  "thema": "Chapter 7 vs Chapter 13 bankruptcy",
+  "begriffe": [
+    "Chapter 7 bankruptcy",
+    "Chapter 13 bankruptcy"
+  ],
+  "ueberschrift": "Chapter 7 vs Chapter 13 Bankruptcy",
+  "titel": "Chapter 7 vs Chapter 13 Bankruptcy - What's the Difference?",
+  "beschreibung": "Chapter 7 can involve selling property and clearing certain debts. Chapter 13 lets people with regular income propose a repayment plan. [Chapter 7 on Wikipedia](https://en.wikipedia.org/wiki/Chapter_7,_Title_11,_United_States_Code) and [Chapter 13 on Wikipedia](https://en.wikipedia.org/wiki/Chapter_13,_Title_11,_United_States_Code).\n\n#shorts #bankruptcy #chapter7 #chapter13 #debt\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "chapter 7 bankruptcy",
+    "chapter 13 bankruptcy",
+    "us bankruptcy law",
+    "debt repayment",
+    "liquidation"
+  ],
+  "hashtags": [
+    "#bankruptcy",
+    "#chapter7",
+    "#chapter13",
+    "#debt"
+  ],
+  "thumbnail": {
+    "zeile": "sale or plan?",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.15,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "SOLD",
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "runter",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "PLAN",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          3,
+          5
+        ],
+        "achse": [
+          "Short end",
+          "Long end"
+        ],
+        "einheit": "years"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "haus",
+      "diagramm": null,
+      "wort": "HOME LOAN",
+      "stimmung": -0.05,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

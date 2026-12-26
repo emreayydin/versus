@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "slug": "arithmetic-mean-return-vs-geometric-mean-return",
+  "thema": "Arithmetic mean return vs Geometric mean return",
+  "begriffe": [
+    "Arithmetic mean return",
+    "Geometric mean return"
+  ],
+  "ueberschrift": "Arithmetic vs Geometric Mean Returns",
+  "titel": "Arithmetic Mean Return vs Geometric Mean Return - What's the Difference?",
+  "beschreibung": "A ten-dollar example shows how the arithmetic mean return can be positive while the geometric mean return is zero.\n\n#shorts #arithmeticmean #geometricmean #annualreturn\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "arithmetic mean return",
+    "geometric mean return",
+    "average annual return",
+    "annualized return"
+  ],
+  "hashtags": [
+    "#arithmeticmean",
+    "#geometricmean",
+    "#annualreturn"
+  ],
+  "thumbnail": {
+    "zeile": "up on average",
+    "zahl": "0%",
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "ADD",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          100,
+          -50,
+          25
+        ],
+        "achse": [
+          "Year one",
+          "Year two",
+          "Average"
+        ],
+        "einheit": "%"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "STEADY",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          10,
+          20,
+          10
+        ],
+        "achse": [
+          "Start",
+          "After year one",
+          "After year two"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "ZERO",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "FLAT",
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}
