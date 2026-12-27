@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "slug": "defined-benefit-vs-defined-contribution",
+  "thema": "Defined benefit vs Defined contribution",
+  "begriffe": [
+    "Defined benefit",
+    "Defined contribution"
+  ],
+  "ueberschrift": "Defined Benefit vs Defined Contribution",
+  "titel": "Defined Benefit vs Defined Contribution - What's the Difference?",
+  "beschreibung": "Defined benefit plans set how your pension is calculated. Defined contribution plans set the rule for what goes into your account, and what you receive depends on the balance.\n\n#shorts #definedbenefit #definedcontribution #pensions #retirementplans\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "defined benefit",
+    "defined contribution",
+    "pension plans",
+    "retirement plans"
+  ],
+  "hashtags": [
+    "#definedbenefit",
+    "#definedcontribution",
+    "#pensions",
+    "#retirementplans"
+  ],
+  "thumbnail": {
+    "zeile": "Money in or out",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": "PENSION",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "OUT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": "IN",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          1000,
+          900
+        ],
+        "achse": [
+          "Paid in",
+          "After a loss"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": -0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "korb",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}

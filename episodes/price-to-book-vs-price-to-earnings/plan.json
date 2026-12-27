@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "slug": "price-to-book-vs-price-to-earnings",
+  "thema": "Price-to-book vs Price-to-earnings",
+  "begriffe": [
+    "Price-to-book",
+    "Price-to-earnings"
+  ],
+  "ueberschrift": "Price-to-Book vs Price-to-Earnings",
+  "titel": "Price-to-Book vs Price-to-Earnings - What's the Difference?",
+  "beschreibung": "One share price, two comparisons. Price-to-book uses book value per share. Price-to-earnings uses yearly profit per share.\n\n#shorts #pricetobook #pricetoearnings #bookvalue #stockvaluation\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "price to book",
+    "price to earnings",
+    "p/b ratio",
+    "p/e ratio",
+    "book value per share",
+    "earnings per share",
+    "stock valuation"
+  ],
+  "hashtags": [
+    "#pricetobook",
+    "#pricetoearnings",
+    "#bookvalue",
+    "#stockvaluation"
+  ],
+  "thumbnail": {
+    "zeile": "Same price, two answers",
+    "zahl": "$24",
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.15,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "BOOK",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          24,
+          6
+        ],
+        "achse": [
+          "Share price",
+          "Book value/share"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "PROFIT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          24,
+          3
+        ],
+        "achse": [
+          "Share price",
+          "Yearly profit/share"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": "ZERO",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.15,
+      "haare": false
+    }
+  ]
+}

@@ -1,8 +1,5 @@
 {
   "offen": [
-    "Defined benefit vs Defined contribution",
-    "Price-to-book vs Price-to-earnings",
-    "Actual cash value vs Replacement cost",
     "Annualized return vs Cumulative return",
     "Money market account vs Money market fund",
     "Spot rate vs Forward rate",
@@ -290,6 +287,9 @@
     "estate-tax-vs-inheritance-tax",
     "surge-pricing-vs-price-gouging",
     "arithmetic-mean-return-vs-geometric-mean-return",
-    "chapter-7-vs-chapter-13-bankruptcy"
+    "chapter-7-vs-chapter-13-bankruptcy",
+    "defined-benefit-vs-defined-contribution",
+    "price-to-book-vs-price-to-earnings",
+    "actual-cash-value-vs-replacement-cost"
   ]
 }

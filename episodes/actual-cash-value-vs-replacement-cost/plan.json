@@ -1,0 +1,126 @@
+{
+  "version": 2,
+  "slug": "actual-cash-value-vs-replacement-cost",
+  "thema": "Actual cash value vs Replacement cost",
+  "begriffe": [
+    "Actual cash value",
+    "Replacement cost"
+  ],
+  "ueberschrift": "Actual Cash Value vs Replacement Cost",
+  "titel": "Actual Cash Value vs Replacement Cost - What's the Difference?",
+  "beschreibung": "A ruined TV shows how actual cash value accounts for depreciation and how replacement cost uses today's price.\n\n#shorts #actualcashvalue #replacementcost #propertyinsurance #depreciation\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "actual cash value",
+    "replacement cost",
+    "property insurance",
+    "depreciation",
+    "insurance valuation"
+  ],
+  "hashtags": [
+    "#actualcashvalue",
+    "#replacementcost",
+    "#propertyinsurance",
+    "#depreciation"
+  ],
+  "thumbnail": {
+    "zeile": "what age changes",
+    "zahl": null,
+    "icon": "schere"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "schere",
+      "diagramm": null,
+      "wort": "AGE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          10,
+          5
+        ],
+        "achse": [
+          "Expected life",
+          "Life left"
+        ],
+        "einheit": "years"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": "TODAY",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          2500,
+          1250
+        ],
+        "achse": [
+          "Replacement cost",
+          "Actual cash value"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "DEDUCTION",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    }
+  ]
+}

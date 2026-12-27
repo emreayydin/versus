@@ -1,0 +1,10 @@
+How can one share price give you two different answers?
+One example will show where each answer comes from.
+Book value is what a company owns minus what it owes, as recorded in its books.
+Price-to-book compares the price with book value per share.
+Say a share costs twenty-four dollars, four times its six dollars of book value.
+Price-to-earnings compares the price with yearly profit per share.
+Twenty-four dollars is eight times three dollars of yearly profit per share.
+The difference is whether you measure the price against book value or yearly profit.
+With zero profit and positive book value, only price-to-book gives you a figure.
+Both figures start with the same share price.
