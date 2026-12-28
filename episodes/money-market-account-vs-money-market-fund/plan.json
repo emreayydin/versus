@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "slug": "money-market-account-vs-money-market-fund",
+  "thema": "Money market account vs Money market fund",
+  "begriffe": [
+    "Money market account",
+    "Money market fund"
+  ],
+  "ueberschrift": "Money Market Account vs Money Market Fund",
+  "titel": "Money Market Account vs Money Market Fund - What's the Difference?",
+  "beschreibung": "A money market account pays interest on a bank deposit. A money market fund invests in short-term debt and pays income as dividends.\n\n#shorts #moneymarketaccount #moneymarketfund #moneymarket #depositinsurance\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "money market account",
+    "money market fund",
+    "money market account vs money market fund",
+    "deposit insurance"
+  ],
+  "hashtags": [
+    "#moneymarketaccount",
+    "#moneymarketfund",
+    "#moneymarket",
+    "#depositinsurance"
+  ],
+  "thumbnail": {
+    "zeile": "who holds your money",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "bank",
+      "diagramm": null,
+      "wort": "DEPOSIT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "INTEREST",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "DEBT",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "DIVIDENDS",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "INSURANCE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}

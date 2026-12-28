@@ -1,0 +1,9 @@
+Your money grew, so why are there two percentages for the same gain?
+A two-year example shows how both figures can be right.
+Annualized return expresses your gain or loss as an equivalent yearly percentage.
+Here, any first-year gain stays invested for the second year.
+Cumulative return measures your total gain or loss over the full period.
+A ten percent gain over two years works out to about four point eight eight percent per year.
+The difference is that annualized return is per year and cumulative return covers the full period.
+That matters when you compare returns measured over different lengths of time.
+You get two ways to describe the same growth.

@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "slug": "annualized-return-vs-cumulative-return",
+  "thema": "Annualized return vs Cumulative return",
+  "begriffe": [
+    "Annualized return",
+    "Cumulative return"
+  ],
+  "ueberschrift": "Annualized Return vs Cumulative Return",
+  "titel": "Annualized Return vs Cumulative Return - What's the Difference?",
+  "beschreibung": "A two-year example shows how annualized return and cumulative return describe the same investment gain.\n\n#shorts #annualizedreturn #cumulativereturn #investmentreturns\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "annualized return",
+    "cumulative return",
+    "investment returns"
+  ],
+  "hashtags": [
+    "#annualizedreturn",
+    "#cumulativereturn",
+    "#investmentreturns"
+  ],
+  "thumbnail": {
+    "zeile": "per year or total",
+    "zahl": "10%",
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "YEARLY",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "TOTAL",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          10,
+          4.88
+        ],
+        "achse": [
+          "Cumulative",
+          "Annualized"
+        ],
+        "einheit": "%"
+      },
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.15,
+      "haare": false
+    }
+  ]
+}
