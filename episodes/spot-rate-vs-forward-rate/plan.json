@@ -1,0 +1,127 @@
+{
+  "version": 2,
+  "slug": "spot-rate-vs-forward-rate",
+  "thema": "Spot rate vs Forward rate",
+  "begriffe": [
+    "Spot rate",
+    "Forward rate"
+  ],
+  "ueberschrift": "Spot Rate vs Forward Rate",
+  "titel": "Spot Rate vs Forward Rate - What's the Difference?",
+  "beschreibung": "A dollar example compares the rate from today to a future payment with the rate between two future dates.\n\n#shorts #spotrate #forwardrate #interestrates #bonds\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "spot rate",
+    "forward rate",
+    "interest rates",
+    "bond yields"
+  ],
+  "hashtags": [
+    "#spotrate",
+    "#forwardrate",
+    "#interestrates",
+    "#bonds"
+  ],
+  "thumbnail": {
+    "zeile": "when rates start",
+    "zahl": null,
+    "icon": "uhr"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "muenze",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "TODAY",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          10,
+          12,
+          15
+        ],
+        "achse": [
+          "Today",
+          "In one year",
+          "In two years"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "uhr",
+      "diagramm": null,
+      "wort": "LATER",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": {
+        "art": "balken",
+        "werte": [
+          12,
+          15
+        ],
+        "achse": [
+          "In one year",
+          "In two years"
+        ],
+        "einheit": "$"
+      },
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "START",
+      "stimmung": 0.1,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.1,
+      "haare": false
+    }
+  ]
+}

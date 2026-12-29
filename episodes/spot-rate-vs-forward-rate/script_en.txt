@@ -1,0 +1,9 @@
+You see two one-year rates today, so why do they start a year apart?
+Ten dollars makes the timing clear.
+A spot rate is the yearly rate that links a future payment to its value today.
+Say ten dollars today matches twelve in one year and fifteen in two years.
+A forward rate is the rate today's spot rates imply between two future dates.
+The rise from twelve to fifteen over year two gives a forward rate of twenty-five percent.
+The difference is when the period starts, today for spot and later for forward.
+That matters when you compare payments due a year apart.
+You can calculate both rates today for different periods.

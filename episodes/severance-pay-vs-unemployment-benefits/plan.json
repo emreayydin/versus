@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "slug": "severance-pay-vs-unemployment-benefits",
+  "thema": "Severance pay vs Unemployment benefits",
+  "begriffe": [
+    "Severance pay",
+    "Unemployment benefits"
+  ],
+  "ueberschrift": "Severance Pay vs Unemployment Benefits",
+  "titel": "Severance Pay vs Unemployment Benefits - What's the Difference?",
+  "beschreibung": "An explanation of the key differences between severance packages from employers and government-provided unemployment benefits.\n\n#shorts #severance #unemployment #economics #personalfinance\n\nThis video explains two terms and how they differ. It is not financial advice and not a recommendation to buy or sell anything.",
+  "tags": [
+    "severance pay",
+    "unemployment benefits",
+    "employment",
+    "labor economics",
+    "personal finance"
+  ],
+  "hashtags": [
+    "#severance",
+    "#unemployment",
+    "#economics",
+    "#personalfinance"
+  ],
+  "thumbnail": {
+    "zeile": "who pays after work",
+    "zahl": null,
+    "icon": "waage"
+  },
+  "bilder": [
+    {
+      "pose": "denken",
+      "icon": null,
+      "diagramm": null,
+      "wort": "WHO PAYS",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": null,
+      "diagramm": null,
+      "wort": "RULES",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "haus",
+      "diagramm": null,
+      "wort": "EMPLOYER",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "sitzen",
+      "icon": "stapel",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.2,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": "bank",
+      "diagramm": null,
+      "wort": "STATE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "prozent",
+      "diagramm": null,
+      "wort": "TAXES",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "zeigen",
+      "icon": "waage",
+      "diagramm": null,
+      "wort": "DIFFERENCE",
+      "stimmung": 0.0,
+      "haare": false
+    },
+    {
+      "pose": "denken",
+      "icon": "schere",
+      "diagramm": null,
+      "wort": null,
+      "stimmung": -0.2,
+      "haare": false
+    },
+    {
+      "pose": "stehen",
+      "icon": null,
+      "diagramm": null,
+      "wort": null,
+      "stimmung": 0.2,
+      "haare": false
+    }
+  ]
+}

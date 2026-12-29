@@ -1,8 +1,5 @@
 {
-  "offen": [
-    "Spot rate vs Forward rate",
-    "Severance pay vs Unemployment benefits"
-  ],
+  "offen": [],
   "used": [
     "stocks-vs-bonds",
     "saving-vs-investing",
@@ -290,6 +287,8 @@
     "price-to-book-vs-price-to-earnings",
     "actual-cash-value-vs-replacement-cost",
     "annualized-return-vs-cumulative-return",
-    "money-market-account-vs-money-market-fund"
+    "money-market-account-vs-money-market-fund",
+    "spot-rate-vs-forward-rate",
+    "severance-pay-vs-unemployment-benefits"
   ]
 }
