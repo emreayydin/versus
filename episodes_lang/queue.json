@@ -1,7 +1,5 @@
 {
-  "offen": [
-    "Recession vs Depression"
-  ],
+  "offen": [],
   "used": [
     "stocks-vs-bonds",
     "saving-vs-investing",
@@ -46,6 +44,7 @@
     "gold-vs-cash",
     "bull-market-vs-bear-market",
     "supply-vs-demand",
-    "cash-flow-vs-profit"
+    "cash-flow-vs-profit",
+    "recession-vs-depression"
   ]
 }
